@@ -262,61 +262,6 @@ def main():
               feed_xml, item_xml, blog='blog', title='Blog', **params)
     make_list(article_posts, '_site/articles/rss.xml',
               feed_xml, item_xml, blog='articles', title='Articles', **params)
-    # Create sitemap.
-    make_sitemap('_site', params['site_url'])
-
-from xml.sax.saxutils import escape
-from urllib.parse import quote
-import os
-
-def make_sitemap(site_dir, site_url):
-    """Generate an XML sitemap compatible with Google Search Console."""
-
-    base_url = site_url.rstrip('/')
-
-    if not base_url.startswith(('http://', 'https://')):
-        base_url = f"https://{base_url}"
-
-    urls = []
-
-    for root, _, files in os.walk(site_dir):
-        for file in files:
-            if not file.endswith('.html'):
-                continue
-
-            full_path = os.path.join(root, file)
-
-            rel_path = os.path.relpath(
-                full_path, site_dir
-            ).replace('\\', '/')
-
-            if rel_path == 'index.html':
-                url_path = ''
-            elif rel_path.endswith('/index.html'):
-                url_path = rel_path[:-10]
-            else:
-                url_path = rel_path
-
-            # Encode spaces and other characters that are not URL-safe.
-            url_path = quote(url_path, safe="/:@-._~")
-
-            urls.append(f"{base_url}/{url_path}")
-
-    xml_items = [
-        '  <url>\n'
-        f'    <loc>{escape(url)}</loc>\n'
-        '  </url>'
-        for url in sorted(set(urls))
-    ]
-
-    sitemap = (
-        '<?xml version="1.0" encoding="UTF-8"?>\n'
-        '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
-        + '\n'.join(xml_items)
-        + '\n</urlset>\n'
-    )
-
-    fwrite(os.path.join(site_dir, 'sitemap.xml'), sitemap)
 
 # Test parameter to be set temporarily by unit tests.
 _test = None
