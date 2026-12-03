@@ -30,25 +30,25 @@
 /* Light mode */
 @media (prefers-color-scheme: light) {
     :root {
-        --color-text: #302b25;
+        --color-text: #302F27;
         --color-link: #1A0101;
         --color-background: #EEE8DC;
-        --color-link-hover: #52634A;
+        --color-link-hover: #526B45;
 
-        --color-nav-bg: #dcd4c6;
-        --color-nav-link: #302b25;
-        --color-nav-link-hover: #52634A;
+        --color-nav-bg: #DCE1D3;
+        --color-nav-link: #30372D;
+        --color-nav-link-hover: #526B45;
 
-        --color-footer-bg: #e3dccf;
-        --color-footer-border: #c9c0b1;
+        --color-footer-bg: #E1E3D7;
+        --color-footer-border: #C5CCB9;
 
-        --color-article-link: #302b25;
-        --color-article-link-hover: #52634A;
-        --color-meta: #71695e;
+        --color-article-link: #302F27;
+        --color-article-link-hover: #526B45;
+        --color-meta: #737768;
 
         --color-button-bg: #EEE8DC;
-        --color-button-text: #1A0101;
-        --color-button-border: #9b8e7b;
+        --color-button-text: #263324;
+        --color-button-border: #A5B199;
     }
 }
 
