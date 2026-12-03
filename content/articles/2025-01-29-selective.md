@@ -6,4 +6,4 @@
 
 Students say campus Palestinian events face disproportionate scrutiny, interruptions and shutdowns by security
 
-Read the full article [here...](https://leveller.ca/2025/01/carletons-selective-application-of-the-rules/)
+Read the full article on [The Leveller](https://leveller.ca/2025/01/carletons-selective-application-of-the-rules/)
