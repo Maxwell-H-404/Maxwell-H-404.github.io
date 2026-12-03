@@ -42,6 +42,10 @@ jobs:
         with:
           path-to-root: './_site'
           base-url-path: 'https://www.maxwellheroux.ca/'
+
+      - name: Fix sitemap namespace
+        run: |
+          sed -i 's|<urlset>|<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">|' _site/sitemap.xml
           
       - name: Setup Pages
         uses: actions/configure-pages@v5
