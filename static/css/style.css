@@ -159,6 +159,31 @@ div .more {
     font-weight: bold;
 }
 
+/* Article origin logos */
+.article-title {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+}
+
+.article-origin {
+    display: inline-flex;
+    flex: 0 0 32px;
+    width: 32px;
+    height: 32px;
+    align-items: center;
+    justify-content: center;
+}
+
+.article-origin img {
+    width: 32px;
+    height: 32px;
+    object-fit: contain;
+    border-radius: 4px;
+    cursor: help;
+}
+
 /* RSS */
 .rss {
     padding: 0.3em 0.35em;
