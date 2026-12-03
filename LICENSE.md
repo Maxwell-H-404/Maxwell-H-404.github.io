@@ -1,6 +1,6 @@
-=====================
+---
 The MIT License (MIT) attached to Makesite.py
-=====================
+---
 
 Copyright (c) 2018-2022 Sunaina Pai
 
@@ -30,9 +30,9 @@ This Font Software is licensed under the SIL Open Font License, Version 1.1.
 This license is copied below, and is also available with a FAQ at:
 http://scripts.sil.org/OFL
 
-=====================
+---
 SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007 attached to Atkinson Hyperlegible Font Project
-=====================
+---
 
 PREAMBLE
 The goals of the Open Font License (OFL) are to stimulate worldwide
