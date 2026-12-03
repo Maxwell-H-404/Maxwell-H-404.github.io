@@ -1,13 +1,21 @@
 ---
 License and Credit Declaration
 ---
-As the code is built upon Makesite.py and I wish to honor the license of that software in full, the code of this project that was from or is derivative of Makesite.py has the license extended to it.
+# Copyright (c) 2026 Maxwell Heroux
+# All rights reserved
+
+# The software included is a derivative of the Carleton Cybersecurity Club website which is a derivative of the original makesite.py.
+# The license text of the original makesite.py is included below and applies to the original code, found at the below-linked repository.
+
+As the code is built upon Makesite.py and I wish to honor the license of that software in full, the code of this project that was from or is derivative of Makesite.py has the license extended to it. Any additional code created for this website shall fall under the Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International Public License, herein referred to as CC BY-NC-ND 4.0.
 
 Further, I credit Carleton University Cybersecurity Club and its members who have up-kept the Carleton Cybersecurity Club website and blog, as this website's code is specifically based upon the version of Makesite.py as amended, updated, and maintained by them.
 
-Any materials directly and solely created by me, including in the form of written posts, logos or icons, or any other content on this page and created for it or other works of mine shall be licensed under the below Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International Public License which allows redistribution and sharing with credit, but does not allow modification, reuse, or any other entitlements. All rights, copyright, trademark, or patent remain with me.
+Any materials directly and solely created by Maxwell Heroux, including in the form of written posts, logos or icons, or any other content on this page and created for it or other works of mine shall be licensed under the below CC BY-NC-ND 4.0 License which allows redistribution and sharing with credit, but does not allow modification, reuse, or any other entitlements. All rights, copyright, trademark, or patent remain with Maxwell Heroux.
 
-All logos, trademarks, written texts, or copyrights referenced, used, etc. are that of the original rights holders and are used in compliance with fair use laws.
+Any materials hosted or linked to on this page created by Maxwell Heroux in collaboration or for publication elsewhere shall retain the same legal copyright as the original publication.
+
+This site contains assets from other rights holders, all of which is used within the guise of fair use. Any and all logos, trademarks, written texts, copyrights, etc. which are referenced, used, cited, etc. are and remain the copyright and property of the original rights holders and are used in compliance with fair use laws.
 
 This summary shall not be considered the full agreements, and the full licenses are displayed below for all relevant materials included.
 
