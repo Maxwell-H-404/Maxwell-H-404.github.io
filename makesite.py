@@ -80,15 +80,22 @@ def rfc_2822_format(date_str):
     return d.strftime('%a, %d %b %Y %H:%M:%S +0000')
 
 def replace_origins(text):
-    for origin in ('leveller', 'cucybersec', 'ckcu', 'cujps'):
-        text = text.replace(
-            '{{ origin:' + origin + ' }}',
+    def replacement(match):
+        origin = match.group(1)
+
+        return (
             '<span class="article-origin">'
-            '<img src="/logos/' + origin + '.jpg" '
-            'alt="' + origin + '" title="' + origin + '">'
+            '<img src="/logos/{}.jpg" '
+            'alt="{} logo" '
+            'title="{}">'
             '</span>'
-        )
-    return text
+        ).format(origin, origin.upper(), origin.upper())
+
+    return re.sub(
+        r'{{\s*origin:\s*(leveller|cucybersec|ckcu)\s*}}',
+        replacement,
+        text
+    )
 
 def read_content(filename):
     """Read content and metadata from file into a dictionary."""
@@ -114,7 +121,7 @@ def read_content(filename):
     if origin in ('leveller', 'cucybersec', 'ckcu', 'cujps'):
         content['origin_html'] = (
             '<span class="article-origin">'
-            '<img src="/logos/{}.jpg" alt="{}" title="{}">'
+            '<img src="/logos/{}.jpg" alt="{} logo" title="{}">'
             '</span>'
         ).format(origin, origin, origin)
     else:
