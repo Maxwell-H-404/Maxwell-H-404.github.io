@@ -79,12 +79,34 @@ nav section, header section, main, footer section {
 /* Navigation panel */
 nav {
     background: var(--color-nav-bg);
-    border-bottom: thin solid #111111;
-    line-height: 3em;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.18);
+    line-height: normal;
+}
+
+nav section {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 4em;
+    gap: 1.5em;
+}
+
+nav .links {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0.4em;
 }
 
 nav a {
-    margin-right: 1em;
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    padding: 0.65em 0.8em;
+    margin: 0;
+    border-radius: 5px;
+    transition: color 0.2s ease, background 0.2s ease;
 }
 
 nav a:link, nav a:visited {
@@ -93,12 +115,63 @@ nav a:link, nav a:visited {
 
 nav a:hover, nav a:active {
     color: var(--color-nav-link-hover);
+    background: rgba(255, 255, 255, 0.07);
     text-decoration: none;
 }
 
 @media screen and (min-width: 600px) {
     nav .links {
         float: right;
+    }
+}
+
+/* Animated underline */
+nav a::after {
+    content: "";
+    position: absolute;
+    bottom: 0.3em;
+    left: 0.8em;
+    right: 0.8em;
+    height: 2px;
+    background: var(--color-link);
+    transform: scaleX(0);
+    transform-origin: center;
+    transition: transform 0.2s ease;
+}
+
+nav a:hover::after {
+    transform: scaleX(1);
+}
+
+/* Current page */
+nav a[aria-current="page"] {
+    color: var(--color-nav-link-hover);
+    background: rgba(255, 255, 255, 0.06);
+}
+
+nav a[aria-current="page"]::after {
+    transform: scaleX(1);
+}
+
+/* Mobile navigation */
+@media screen and (max-width: 600px) {
+    nav section {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.3em;
+        padding-top: 0.5em;
+        padding-bottom: 0.5em;
+    }
+
+    nav .links {
+        width: 100%;
+        justify-content: flex-start;
+        gap: 0.2em;
+    }
+
+    nav a {
+        padding: 0.55em 0.65em;
+        font-size: 0.9em;
     }
 }
 
