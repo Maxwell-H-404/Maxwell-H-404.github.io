@@ -1,36 +1,54 @@
-/* Color Variables */
+/* Color Variables (dark mode by default)*/
 :root {
-    --color-text: #e0e0e0;
-    --color-link: #90caf9;
-    --color-background: #0e0f0f;
-    --color-link-hover: #90caf9;
-    --color-nav-bg: #191b1c;
-    --color-nav-link: #cccccc;
-    --color-nav-link-hover: #ffffff;
-    --color-footer-bg: #141819;
-    --color-footer-border: #333333;
-    --color-article-link: #e0e0e0;
-    --color-article-link-hover: #bbbbbb;
-    --color-meta: #aaaaaa;
+    color-scheme: light dark;
+
+    --color-text: #e2e6df;
+    --color-link: #a7c99a;
+    --color-background: #0e100e;
+    --color-link-hover: #c5ddba;
+
+    --color-nav-bg: #191e1a;
+    --color-nav-link: #d0d8cf;
+    --color-nav-link-hover: #c5ddba;
+
+    --color-footer-bg: #141a16;
+    --color-footer-border: #343e35;
+
+    --color-article-link: #e0e6df;
+    --color-article-link-hover: #b8cbb3;
+    --color-meta: #aab4a8;
+
+    --color-button-bg: #253329;
+    --color-button-text: #e4eee2;
+    --color-button-border: #526b55;
+
     --color-rss-bg: #ff6600;
     --color-rss-bg-hover: #ff8822;
     --color-rss-text: #ffffff;
 }
 
+/* Light mode */
 @media (prefers-color-scheme: light) {
     :root {
-        --color-text: #333333;
-        --color-link: #0000e0;
-        --color-background: #ffffff;
-        --color-link-hover: #0000ff;
-        --color-nav-bg: #333333;
-        --color-nav-link: #cccccc;
-        --color-nav-link-hover: #ffffff;
-        --color-footer-bg: #f0f0f0;
-        --color-footer-border: #e0e0e0;
-        --color-article-link: #333333;
-        --color-article-link-hover: #777777;
-        --color-meta: #777777;
+        --color-text: #302b25;
+        --color-link: #1A0101;
+        --color-background: #EEE8DC;
+        --color-link-hover: #52634A;
+
+        --color-nav-bg: #dcd4c6;
+        --color-nav-link: #302b25;
+        --color-nav-link-hover: #52634A;
+
+        --color-footer-bg: #e3dccf;
+        --color-footer-border: #c9c0b1;
+
+        --color-article-link: #302b25;
+        --color-article-link-hover: #52634A;
+        --color-meta: #71695e;
+
+        --color-button-bg: #EEE8DC;
+        --color-button-text: #1A0101;
+        --color-button-border: #9b8e7b;
     }
 }
 
