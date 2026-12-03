@@ -265,27 +265,33 @@ def main():
     # Create sitemap.
     make_sitemap('_site', params['site_url'])
 
+from xml.sax.saxutils import escape
+
 def make_sitemap(site_dir, site_url):
-    """Generate sitemap.xml from all HTML files in the output directory."""
+    """Generate a Google Search Console-compatible sitemap.xml."""
+    base_url = site_url.rstrip('/')
+    if not base_url.startswith(('http://', 'https://')):
+        base_url = f"https://{base_url}"
+
     urls = []
     for root, _, files in os.walk(site_dir):
         for file in files:
             if file.endswith('.html'):
                 full_path = os.path.join(root, file)
                 rel_path = os.path.relpath(full_path, site_dir).replace('\\', '/')
-                # Clean index.html from URLs for cleaner SEO paths
                 if rel_path == 'index.html':
                     url_path = ''
                 elif rel_path.endswith('/index.html'):
                     url_path = rel_path[:-10]
                 else:
                     url_path = rel_path
-                urls.append(f"{site_url.rstrip('/')}/{url_path}")
+                urls.append(f"{base_url}/{url_path}")
 
     xml_items = [
-        f"  <url>\n    <loc>{url}</loc>\n  </url>"
+        f"  <url>\n    <loc>{escape(url)}</loc>\n  </url>"
         for url in sorted(urls)
     ]
+
     sitemap = (
         '<?xml version="1.0" encoding="UTF-8"?>\n'
         '<urlset xmlns="http://sitemaps.org">\n'
