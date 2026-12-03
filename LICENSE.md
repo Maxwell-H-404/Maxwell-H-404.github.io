@@ -1,11 +1,12 @@
 ---
 License and Credit Declaration
 ---
-# Copyright (c) 2026 Maxwell Heroux
-# All rights reserved
+Copyright (c) 2026 Maxwell Heroux
+All rights reserved
 
-# The software included is a derivative of the Carleton Cybersecurity Club website which is a derivative of the original makesite.py.
-# The license text of the original makesite.py is included below and applies to the original code, found at the below-linked repository.
+The software included is a derivative of the Carleton Cybersecurity Club website which is a derivative of the original makesite.py.
+
+The license text of the original makesite.py is included below and applies to the original code, found at the below-linked repository.
 
 As the code is built upon Makesite.py and I wish to honor the license of that software in full, the code of this project that was from or is derivative of Makesite.py has the license extended to it. Any additional code created for this website shall fall under the Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International Public License, herein referred to as CC BY-NC-ND 4.0.
 
