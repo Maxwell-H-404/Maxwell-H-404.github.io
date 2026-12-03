@@ -166,9 +166,9 @@ div .more {
 
 .article-origin {
     display: inline-flex;
-    width: 0.75em;
-    height: 0.75em;
-    margin-left: 0.4em;
+    width: 0.9em;
+    height: 0.9em;
+    margin-right: 0.3em;
     align-items: center;
     justify-content: center;
     vertical-align: middle;
