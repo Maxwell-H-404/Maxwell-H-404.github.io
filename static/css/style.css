@@ -165,21 +165,25 @@ div .more {
 }
 
 .article-origin {
-    display: inline-flex;
-    width: 0.9em;
-    height: 0.9em;
+    display: inline-block;
+    width: 1em;
+    height: 1em;
     margin-right: 0.3em;
+    /* vertical-align: -0.12em; 
     align-items: center;
-    justify-content: center;
+    justify-content: center; */
     vertical-align: middle;
+    border: 1px solid #ffffff;
 }
 
 .article-origin img {
+    display: block;
     width: 100%;
     height: 100%;
     object-fit: contain;
     border-radius: 4px;
-    cursor: help;
+    /* cursor: help; */
+    border: 1px solid #ffffff;
 }
 
 /* RSS */
