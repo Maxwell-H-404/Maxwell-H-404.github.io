@@ -262,6 +262,37 @@ def main():
               feed_xml, item_xml, blog='blog', title='Blog', **params)
     make_list(article_posts, '_site/articles/rss.xml',
               feed_xml, item_xml, blog='articles', title='Articles', **params)
+    # Create sitemap.
+    make_sitemap('_site', params['site_url'])
+
+def make_sitemap(site_dir, site_url):
+    """Generate sitemap.xml from all HTML files in the output directory."""
+    urls = []
+    for root, _, files in os.walk(site_dir):
+        for file in files:
+            if file.endswith('.html'):
+                full_path = os.path.join(root, file)
+                rel_path = os.path.relpath(full_path, site_dir).replace('\\', '/')
+                # Clean index.html from URLs for cleaner SEO paths
+                if rel_path == 'index.html':
+                    url_path = ''
+                elif rel_path.endswith('/index.html'):
+                    url_path = rel_path[:-10]
+                else:
+                    url_path = rel_path
+                urls.append(f"{site_url.rstrip('/')}/{url_path}")
+
+    xml_items = [
+        f"  <url>\n    <loc>{url}</loc>\n  </url>"
+        for url in sorted(urls)
+    ]
+    sitemap = (
+        '<?xml version="1.0" encoding="UTF-8"?>\n'
+        '<urlset xmlns="http://sitemaps.org">\n'
+        + '\n'.join(xml_items) +
+        '\n</urlset>\n'
+    )
+    fwrite(os.path.join(site_dir, 'sitemap.xml'), sitemap)
 
 # Test parameter to be set temporarily by unit tests.
 _test = None
