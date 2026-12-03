@@ -291,15 +291,14 @@ div .more {
     display: block;
 }
 
+/* Organization logos */
 .article-origin {
     display: inline-block;
     width: 1em;
     height: 1em;
     margin-right: 0.3em;
-    vertical-align: -0.12em; 
-    align-items: center;
-    justify-content: center;
-    /* border: 1px solid #ffffff; */
+    vertical-align: -0.12em;
+    box-sizing: border-box;
 }
 
 .article-origin img {
@@ -308,8 +307,8 @@ div .more {
     height: 100%;
     object-fit: contain;
     border-radius: 4px;
-    /* cursor: help; */
-    border: 1px solid #ffffff;
+    border: 1px solid var(--color-footer-border);
+    box-sizing: border-box;
 }
 
 /* RSS */
