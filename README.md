@@ -20,10 +20,17 @@ Added Features
   - Shortcodes for Organizations I am affiliated with, to display their logo in-line of text
   - Creation of a sitemap.xml into the workflow, compatible with Google Search Console for additional SEO
   - Enhanced navigation, including detection of current page and a lightweight hover animation
-  - Usage of the "Atkinson Hyperlegible" Font from the Braille Institute for improved readability
-  - Keyboard navigation improvements
-  - Language header added throughout for automatic recognition including those of screen-readers
   - Split "Articles" and "Blog" sections allowing this to be multi-purpose as a blog and an archive of past works published elsewhere
+
+Accessibility Improvements and Considerations
+  - Usage of the "Atkinson Hyperlegible" Font from the Braille Institute for improved readability
+  - Keyboard navigation improvements to comply with WCAG SC 2.4.1
+  - Language header added throughout for automatic recognition including those of screen-readers and complying with WCAG SC 3.1.1
+  - Persistent link distinction to comply with WCAG SC 1.4.1
+  - Compliance with WCAG SC 2.1, 1.4.3, 1.4.4, 1.4.6, and more considered in the theme color choices
+  - Site map and SEO improvements offer multiple ways to find pages, working toward WCAG SC 2.4.5 compliance.
+  - Navigation improvements utilize aria-current to provide further information to screen-reader software and comply with WCAG SC 1.3.1
+  - Regular testing with automated testing sites, as well as with a screen reader on my own system to test all of the above and more in multiple varying conditions.
 
 Credits
 -------
