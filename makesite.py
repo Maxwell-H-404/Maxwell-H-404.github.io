@@ -98,6 +98,18 @@ def read_content(filename):
     for key, val, end in read_headers(text):
         content[key] = val
 
+    # Generate organization logo HTML when origin is recognized.
+    origin = content.get('origin', '').strip().lower()
+    
+    if origin in ('leveller', 'cucybersec'):
+        content['origin_html'] = (
+            '<span class="article-origin">'
+            '<img src="/logos/{}.jpg" alt="{}" title="{}">'
+            '</span>'
+        ).format(origin, origin, origin)
+    else:
+        content['origin_html'] = ''
+        
     # Separate content from headers.
     text = text[end:]
 
@@ -183,9 +195,9 @@ def main():
     # Default parameters.
     params = {
         'base_path': '',
-        'subtitle': 'Carleton Cybersecurity Club',
-        'author': 'CCC',
-        'site_url': 'https://cucybersec.club',
+        'subtitle': 'Maxwell Heroux',
+        'author': 'Maxwell',
+        'site_url': 'https://www.maxwellheroux.ca',
         'current_year': datetime.datetime.now().year
     }
 
