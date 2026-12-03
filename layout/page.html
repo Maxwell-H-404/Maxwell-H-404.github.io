@@ -39,5 +39,20 @@
 </section>
 </footer>
 
+<!-- Simple Javascript to handle current page identification and thus allow the navigation to highlight current page, if Javascript is disabled this literally impacts nothing but the cosmetic look -->
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+    const currentPath = window.location.pathname.replace(/\/$/, '') || '/';
+
+    document.querySelectorAll('nav a').forEach(link => {
+        const linkPath = new URL(link.href).pathname.replace(/\/$/, '') || '/';
+
+        if (linkPath === currentPath) {
+            link.setAttribute('aria-current', 'page');
+        }
+    });
+});
+</script>
+    
 </body>
 </html>
