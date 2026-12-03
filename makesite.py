@@ -79,6 +79,16 @@ def rfc_2822_format(date_str):
     d = datetime.datetime.strptime(date_str, '%Y-%m-%d')
     return d.strftime('%a, %d %b %Y %H:%M:%S +0000')
 
+def replace_origins(text):
+    for origin in ('leveller', 'cucybersec'):
+        text = text.replace(
+            '{{ origin:' + origin + ' }}',
+            '<span class="article-origin">'
+            '<img src="/logos/' + origin + '.jpg" '
+            'alt="' + origin + '" title="' + origin + '">'
+            '</span>'
+        )
+    return text
 
 def read_content(filename):
     """Read content and metadata from file into a dictionary."""
@@ -126,6 +136,9 @@ def read_content(filename):
                 text = strip_element(text, 'h1')
         except ImportError as e:
             log('WARNING: Cannot render Markdown in {}: {}', filename, str(e))
+
+    # Replace organization logo shortcodes.
+    text = replace_origins(text)
 
     # Update the dictionary with content and RFC 2822 date.
     content.update({
