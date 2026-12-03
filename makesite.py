@@ -92,7 +92,7 @@ def replace_origins(text):
         ).format(origin, origin.upper(), origin.upper())
 
     return re.sub(
-        r'{{\s*origin:\s*(leveller|cucybersec|ckcu)\s*}}',
+        r'{{\s*origin:\s*(leveller|cucybersec|ckcu|cujps)\s*}}',
         replacement,
         text
     )
