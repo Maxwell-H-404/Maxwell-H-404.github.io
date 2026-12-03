@@ -169,10 +169,9 @@ div .more {
     width: 1em;
     height: 1em;
     margin-right: 0.3em;
-    /* vertical-align: -0.12em; 
+    vertical-align: -0.12em; 
     align-items: center;
-    justify-content: center; */
-    vertical-align: middle;
+    justify-content: center;
     border: 1px solid #ffffff;
 }
 
