@@ -80,7 +80,7 @@ def rfc_2822_format(date_str):
     return d.strftime('%a, %d %b %Y %H:%M:%S +0000')
 
 def replace_origins(text):
-    for origin in ('leveller', 'cucybersec'):
+    for origin in ('leveller', 'cucybersec', 'ckcu', 'cujps'):
         text = text.replace(
             '{{ origin:' + origin + ' }}',
             '<span class="article-origin">'
@@ -111,7 +111,7 @@ def read_content(filename):
     # Generate organization logo HTML when origin is recognized.
     origin = content.get('origin', '').strip().lower()
     
-    if origin in ('leveller', 'cucybersec'):
+    if origin in ('leveller', 'cucybersec', 'ckcu', 'cujps'):
         content['origin_html'] = (
             '<span class="article-origin">'
             '<img src="/logos/{}.jpg" alt="{}" title="{}">'
