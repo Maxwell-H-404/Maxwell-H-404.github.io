@@ -247,21 +247,21 @@ def main():
     blog_posts = make_pages('content/blog/*.md',
                             '_site/blog/{{ slug }}/index.html',
                             post_layout, blog='blog', **params)
-    article_posts = make_pages('content/articles/*.md',
-                            '_site/articles/{{ slug }}/index.html',
-                            post_layout, blog='articles', **params)
+    article_posts = make_pages('content/works/*.md',
+                            '_site/works/{{ slug }}/index.html',
+                            post_layout, blog='works', **params)
 
     # Create blog list pages.
     make_list(blog_posts, '_site/blog/index.html',
               list_layout, item_layout, blog='blog', title='Blog', **params)
-    make_list(article_posts, '_site/articles/index.html',
-              list_layout, item_layout, blog='articles', title='Articles', **params)
+    make_list(article_posts, '_site/works/index.html',
+              list_layout, item_layout, blog='works', title='works', **params)
 
     # Create RSS feeds.
     make_list(blog_posts, '_site/blog/rss.xml',
               feed_xml, item_xml, blog='blog', title='Blog', **params)
-    make_list(article_posts, '_site/articles/rss.xml',
-              feed_xml, item_xml, blog='articles', title='Articles', **params)
+    make_list(article_posts, '_site/works/rss.xml',
+              feed_xml, item_xml, blog='works', title='works', **params)
 
 # Test parameter to be set temporarily by unit tests.
 _test = None
