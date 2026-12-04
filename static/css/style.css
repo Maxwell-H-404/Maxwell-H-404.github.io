@@ -198,12 +198,12 @@ nav a:hover::after {
 }
 
 /* Highlight current page */
-header nav a[aria-current="page"] {
+.site-header nav a[aria-current="page"] {
     color: var(--color-nav-link-hover);
     background: rgba(255, 255, 255, 0.06);
 }
 
-header nav a[aria-current="page"]::after {
+.site-header nav a[aria-current="page"]::after {
     transform: scaleX(1);
 }
 
