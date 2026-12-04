@@ -92,7 +92,7 @@ def replace_origins(text):
         ).format(origin, origin.upper(), origin.upper())
 
     return re.sub(
-        r'{{\s*origin:\s*(leveller|cucybersec|ckcu|cujps)\s*}}',
+        r'{{\s*origin:\s*(leveller|cucybersec|ckcu|cujps|mdo)\s*}}',
         replacement,
         text
     )
@@ -118,7 +118,7 @@ def read_content(filename):
     # Generate organization logo HTML when origin is recognized.
     origin = content.get('origin', '').strip().lower()
     
-    if origin in ('leveller', 'cucybersec', 'ckcu', 'cujps'):
+    if origin in ('leveller', 'cucybersec', 'ckcu', 'cujps', 'mdo'):
         content['origin_html'] = (
             '<span class="article-origin">'
             '<img src="/logos/{}.jpg" alt="{} logo" title="{}">'
