@@ -197,13 +197,13 @@ nav a:hover::after {
     transform: scaleX(1);
 }
 
-/* Current page */
-nav a[aria-current="page"] {
+/* Highlight current page */
+header nav a[aria-current="page"] {
     color: var(--color-nav-link-hover);
     background: rgba(255, 255, 255, 0.06);
 }
 
-nav a[aria-current="page"]::after {
+header nav a[aria-current="page"]::after {
     transform: scaleX(1);
 }
 
