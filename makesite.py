@@ -255,13 +255,13 @@ def main():
     make_list(blog_posts, '_site/blog/index.html',
               list_layout, item_layout, blog='blog', title='Blog', **params)
     make_list(article_posts, '_site/works/index.html',
-              list_layout, item_layout, blog='works', title='works', **params)
+              list_layout, item_layout, blog='works', title='Works', **params)
 
     # Create RSS feeds.
     make_list(blog_posts, '_site/blog/rss.xml',
               feed_xml, item_xml, blog='blog', title='Blog', **params)
     make_list(article_posts, '_site/works/rss.xml',
-              feed_xml, item_xml, blog='works', title='works', **params)
+              feed_xml, item_xml, blog='works', title='Works', **params)
 
 # Test parameter to be set temporarily by unit tests.
 _test = None
