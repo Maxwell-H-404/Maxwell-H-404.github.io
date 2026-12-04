@@ -406,58 +406,39 @@ main a:hover {
     margin: 2em auto;
 }
 
+.carousel-slides {
+    height: clamp(24rem, 70vh, 36rem);
+}
+
 .carousel-slide {
+    height: 100%;
     margin: 0;
+    display: flex;
+    flex-direction: column;
     text-align: center;
+}
+
+.carousel-slide[hidden] {
+    display: none;
 }
 
 .carousel-slide img {
     display: block;
+    flex: 1 1 auto;
+    min-height: 0;
     width: 100%;
-    height: auto;
-    max-height: 600px;
+    height: 0;
+    max-height: none;
     object-fit: contain;
     margin: 0 auto;
 }
 
 .carousel-slide figcaption {
-    margin-top: 0.5em;
-    font-size: 0.9em;
-    color: var(--color-meta);
-}
-
-.carousel-controls {
+    flex: 0 0 3em;
     display: flex;
     align-items: center;
     justify-content: center;
-    gap: 1em;
-    margin-top: 1em;
-}
-
-.carousel-controls[hidden] {
-    display: none;
-}
-
-.carousel-controls button {
-    padding: 0.5em 1em;
-    border: 1px solid var(--color-footer-border);
-    border-radius: 5px;
-    background: var(--color-footer-bg);
-    color: var(--color-text);
-    font: inherit;
-    cursor: pointer;
-}
-
-.carousel-controls button:hover {
-    background: var(--color-nav-bg);
-    color: var(--color-nav-link-hover);
-}
-
-.carousel-controls button:focus-visible {
-    outline: 3px solid var(--color-link);
-    outline-offset: 3px;
-}
-
-.carousel-status {
+    margin-top: 0.5em;
     font-size: 0.9em;
+    color: var(--color-meta);
 }
