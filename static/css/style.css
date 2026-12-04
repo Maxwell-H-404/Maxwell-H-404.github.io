@@ -522,12 +522,13 @@ main a:hover {
 
 .page-toc a {
     color: var(--color-link);
-    text-decoration: underline;
+/*    text-decoration: underline;*/
     text-underline-offset: 3px;
 }
 
 .page-toc a:hover {
     color: var(--color-link-hover);
+    text-decoration: underline;
 }
 
 .page-toc a:focus-visible {
