@@ -408,6 +408,9 @@ main a:hover {
 
 /* Fixed-height area shared by all slides */
 .carousel-slides {
+    border: 2px solid var(--color-footer-border);
+    border-radius: 5px;
+    box-sizing: border-box;
     height: clamp(24rem, 70vh, 36rem);
 }
 
