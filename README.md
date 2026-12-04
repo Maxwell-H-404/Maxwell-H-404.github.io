@@ -21,6 +21,8 @@ Added Features
   - Creation of a sitemap.xml into the workflow, compatible with Google Search Console for additional SEO
   - Enhanced navigation, including detection of current page and a lightweight hover animation
   - Split "Articles" and "Blog" sections allowing this to be multi-purpose as a blog and an archive of past works published elsewhere
+  - Added image carousel through Javascript and CSS, for usage anywhere on the website with ease in HTML.
+  - Added navigation CSS to make easy theme-integrated tables of contents for larger pages.
 
 Accessibility Improvements and Considerations
   - Usage of the "Atkinson Hyperlegible" Font from the Braille Institute for improved readability
