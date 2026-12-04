@@ -388,6 +388,10 @@ div .more {
 }
 
 /* Persistent link distinction */
+nav a {
+    text-decoration: none;
+}
+
 article a,
 main a {
     text-decoration: underline;
@@ -395,6 +399,7 @@ main a {
     text-underline-offset: 3px;
 }
 
+/* Hover decoration */
 article a:hover,
 main a:hover {
     text-decoration-thickness: 2px;
@@ -449,7 +454,7 @@ main a:hover {
     color: var(--color-meta);
 }
 
-/* Original navigation controls — styling preserved */
+/* Original navigation controls */
 .carousel-controls {
     display: flex;
     align-items: center;
@@ -526,17 +531,15 @@ main a:hover {
     text-underline-offset: 3px;
 }
 
-.page-toc a:hover {
+/*.page-toc a:hover {
     color: var(--color-link-hover);
     text-decoration: underline;
-}
+}*/
 
 .page-toc a:focus-visible {
     outline: 2px solid var(--color-link);
     outline-offset: 4px;
 }
-
-/* Expanded view for carousel image */
 
 /* Expanded view for carousel image */
 .carousel-slide img {
